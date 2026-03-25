@@ -1,6 +1,6 @@
 """Domain configuration types for spec-factory plugins.
 
-A domain plugin (e.g. ``911-spec-factory``) defines its artifact types and
+A domain plugin defines its artifact types and
 validation rules by constructing a ``DomainConfig``. The core engine uses
 this config to discover files, run validators, and produce reports without
 any domain-specific knowledge baked in.

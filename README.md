@@ -1,5 +1,9 @@
 # Spec Factory
 
+[![CI](https://github.com/rmohid/spec-factory/actions/workflows/ci.yml/badge.svg)](https://github.com/rmohid/spec-factory/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
+
 ## The Problem
 
 Spec reviews are subjective and unenforceable. Two reviewers look at the same document and give different feedback. Quality checks exist as local pre-commit hooks that any developer can skip with `--no-verify`. There is no centralized gate, no audit trail, and no way to prove after the fact that a document was reviewed before it merged.
@@ -14,7 +18,7 @@ Zero runtime dependencies. Python 3.11+ standard library only.
 
 This is a **template repository**. You fork it, define your domain's artifact types and quality gates, and run it locally and in CI. The example domain (an ADR pipeline) ships as a working reference implementation that you replace with your own.
 
-The project was extracted from [911-spec-factory-cloud](https://github.com/Versaterm-Public-Safety/911-spec-factory-cloud), a production tool for validating NG911 emergency system specifications. The domain-specific validation logic was removed and replaced with a generic plugin architecture. The core engine, CLI, audit trail, and CI pipeline are the same battle-tested code.
+The core engine, CLI, audit trail, and CI pipeline were extracted from a production tool that validates emergency system specifications. The domain-specific logic was removed and replaced with a generic plugin architecture.
 
 ## Quick Start
 

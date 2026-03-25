@@ -9,6 +9,7 @@ import os
 import subprocess
 import sys
 import textwrap
+from pathlib import Path
 
 import pytest
 
@@ -297,5 +298,5 @@ class TestMainSubprocess:
         assert result.returncode == 2
 
     def test_status_exits_zero(self):
-        result = self._run("status", cwd="/home/rmohid/code/spec-factory")
+        result = self._run("status", cwd=str(Path(__file__).resolve().parents[2].parent))
         assert result.returncode == 0

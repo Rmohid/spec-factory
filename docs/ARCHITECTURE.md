@@ -1,6 +1,6 @@
 # Architecture
 
-This document describes the architecture of spec-factory, a template for deterministic specification validation. The project was extracted from [911-spec-factory-cloud](https://github.com/Versaterm-Public-Safety/911-spec-factory-cloud), where it validated NG911 emergency system specifications. The domain-specific logic was removed; the core engine, CLI, audit trail, and CI pipeline remain.
+This document describes the architecture of spec-factory, a template for deterministic specification validation. The core engine, CLI, audit trail, and CI pipeline were extracted from a production tool that validates emergency system specifications. The domain-specific logic was removed; the generic framework remains.
 
 ---
 
